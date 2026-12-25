@@ -1,5 +1,5 @@
 .footer {
-  padding: 100px 0;
+  padding: 96px 0;
   background-color: #2e2f42;
 }
 
@@ -29,19 +29,27 @@
 .footer-left {
   max-width: 264px;
   flex-shrink: 0;
+  text-align: center;
 }
 
 .footer .container {
   display: flex;
-  align-items: flex-start;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 72px;
 }
 
 .footer-right {
-  margin-left: 120px;
+  text-align: center;
 }
 
 .footer-subscribe {
-  margin-left: 83px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  max-width: 398px;
 }
 
 .footer-social-title {
@@ -73,18 +81,19 @@
 }
 
 .footer-subscribe {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
+  margin-left: 0;
 }
 
 .footer-subscribe-form {
   display: flex;
-  gap: 24px;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
 }
 
 .footer-subscribe-label {
-  width: 264px;
+  width: 100%;
   height: 40px;
 }
 
@@ -138,4 +147,69 @@
 .footer-subscribe-button:hover,
 .footer-subscribe-button:focus {
   background-color: #31d0aa;
+}
+
+@media (min-width: 768px) {
+  .footer .container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: flex-start;
+    column-gap: 24px;
+    padding-right: 108px;
+    padding-left: 108px;
+  }
+
+  .footer-left,
+  .footer-right {
+    text-align: left;
+  }
+
+  .footer-right .socials-list {
+    justify-content: flex-start;
+  }
+
+  .footer-subscribe {
+    align-items: flex-start;
+    flex-basis: 100%;
+    max-width: none;
+  }
+
+  .footer-subscribe-form {
+    flex-direction: row;
+    gap: 24px;
+  }
+
+  .footer-subscribe-label {
+    width: 264px;
+    flex-shrink: 0;
+  }
+}
+
+@media (min-width: 1158px) {
+  .footer {
+    padding: 100px 0;
+  }
+
+  .footer .container {
+    flex-wrap: nowrap;
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+
+  .footer-left {
+    text-align: left;
+    margin-right: 120px;
+  }
+
+  .footer-right {
+    flex-shrink: 0;
+  }
+
+  .footer-subscribe {
+    flex-basis: auto;
+    align-items: flex-start;
+    margin-left: auto;
+    max-width: none;
+  }
 }

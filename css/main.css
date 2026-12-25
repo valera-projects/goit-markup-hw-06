@@ -4,6 +4,9 @@
 /* Header section */
 @import './header.css';
 
+/* Mobile menu */
+@import './mobile-menu.css';
+
 /* Hero section */
 @import './hero.css';
 

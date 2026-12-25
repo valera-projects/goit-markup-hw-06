@@ -47,6 +47,17 @@
             </li>
           </ul>
         </address>
+        <button
+          class="mobile-menu-open-button"
+          type="button"
+          aria-label="Open menu"
+          aria-controls="mobile-menu"
+          data-menu-open
+        >
+          <svg width="17" height="15" fill="#2e2f42">
+            <use href="./images/icons.svg#icon-menu"></use>
+          </svg>
+        </button>
       </div>
     </header>
 
@@ -55,7 +66,9 @@
       <section class="hero" id="hero">
         <div class="container">
           <h1 class="hero-title">Effective Solutions for Your Business</h1>
-          <button class="hero-button" type="button">Order Service</button>
+          <button class="hero-button" type="button" data-modal-open>
+            Order Service
+          </button>
         </div>
       </section>
 
@@ -145,8 +158,10 @@
               <img
                 class="team-image"
                 src="./images/team-1.jpg"
+                srcset="./images/team-1.jpg 1x, ./images/team-1@2x.jpg 2x"
                 alt="Mark Guerrero"
                 width="264"
+                height="260"
               />
               <div class="team-item-content">
                 <h3 class="team-item-title">Mark Guerrero</h3>
@@ -207,8 +222,10 @@
               <img
                 class="team-image"
                 src="./images/team-2.jpg"
+                srcset="./images/team-2.jpg 1x, ./images/team-2@2x.jpg 2x"
                 alt="Tom Ford"
                 width="264"
+                height="260"
               />
               <div class="team-item-content">
                 <h3 class="team-item-title">Tom Ford</h3>
@@ -269,8 +286,10 @@
               <img
                 class="team-image"
                 src="./images/team-3.jpg"
+                srcset="./images/team-3.jpg 1x, ./images/team-3@2x.jpg 2x"
                 alt="Camila Garcia"
                 width="264"
+                height="260"
               />
               <div class="team-item-content">
                 <h3 class="team-item-title">Camila Garcia</h3>
@@ -331,8 +350,10 @@
               <img
                 class="team-image"
                 src="./images/team-4.jpg"
+                srcset="./images/team-4.jpg 1x, ./images/team-4@2x.jpg 2x"
                 alt="Daniel Wilson"
                 width="264"
+                height="260"
               />
               <div class="team-item-content">
                 <h3 class="team-item-title">Daniel Wilson</h3>
@@ -403,8 +424,13 @@
                 <img
                   class="portfolio-image"
                   src="./images/portfolio-1.jpg"
+                  srcset="
+                    ./images/portfolio-1.jpg    1x,
+                    ./images/portfolio-1@2x.jpg 2x
+                  "
                   alt="Banking App"
                   width="360"
+                  height="300"
                 />
                 <p class="portfolio-overlay">
                   14 Stylish and User-Friendly App Design Concepts · Task
@@ -422,8 +448,13 @@
                 <img
                   class="portfolio-image"
                   src="./images/portfolio-2.jpg"
+                  srcset="
+                    ./images/portfolio-2.jpg    1x,
+                    ./images/portfolio-2@2x.jpg 2x
+                  "
                   alt="Cashless Payment"
                   width="360"
+                  height="300"
                 />
                 <p class="portfolio-overlay">
                   14 Stylish and User-Friendly App Design Concepts · Task
@@ -441,8 +472,13 @@
                 <img
                   class="portfolio-image"
                   src="./images/portfolio-3.jpg"
+                  srcset="
+                    ./images/portfolio-3.jpg    1x,
+                    ./images/portfolio-3@2x.jpg 2x
+                  "
                   alt="Meditation App"
                   width="360"
+                  height="300"
                 />
                 <p class="portfolio-overlay">
                   14 Stylish and User-Friendly App Design Concepts · Task
@@ -460,8 +496,13 @@
                 <img
                   class="portfolio-image"
                   src="./images/portfolio-4.jpg"
+                  srcset="
+                    ./images/portfolio-4.jpg    1x,
+                    ./images/portfolio-4@2x.jpg 2x
+                  "
                   alt="Taxi Service"
                   width="360"
+                  height="300"
                 />
                 <p class="portfolio-overlay">
                   14 Stylish and User-Friendly App Design Concepts · Task
@@ -479,8 +520,13 @@
                 <img
                   class="portfolio-image"
                   src="./images/portfolio-5.jpg"
+                  srcset="
+                    ./images/portfolio-5.jpg    1x,
+                    ./images/portfolio-5@2x.jpg 2x
+                  "
                   alt="Screen Illustrations"
                   width="360"
+                  height="300"
                 />
                 <p class="portfolio-overlay">
                   14 Stylish and User-Friendly App Design Concepts · Task
@@ -498,8 +544,13 @@
                 <img
                   class="portfolio-image"
                   src="./images/portfolio-6.jpg"
+                  srcset="
+                    ./images/portfolio-6.jpg    1x,
+                    ./images/portfolio-6@2x.jpg 2x
+                  "
                   alt="Online Courses"
                   width="360"
+                  height="300"
                 />
                 <p class="portfolio-overlay">
                   14 Stylish and User-Friendly App Design Concepts · Task
@@ -584,9 +635,84 @@
         </div>
       </div>
     </footer>
-    <div class="backdrop" id="modal">
+
+    <!-- Mobile menu section -->
+    <div class="mobile-menu" id="mobile-menu" data-menu>
+      <button
+        class="mobile-menu-close-button"
+        type="button"
+        aria-label="Close menu"
+        data-menu-close
+      >
+        <svg width="8" height="8" fill="#2e2f42">
+          <use href="./images/icons.svg#icon-close"></use>
+        </svg>
+      </button>
+      <nav class="mobile-menu-nav" aria-label="Mobile navigation">
+        <ul class="mobile-menu-nav-list">
+          <li>
+            <a class="mobile-menu-nav-link" href="#features">Features</a>
+          </li>
+          <li>
+            <a class="mobile-menu-nav-link" href="#team">Team</a>
+          </li>
+          <li>
+            <a class="mobile-menu-nav-link" href="#portfolio">Portfolio</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="mobile-menu-bottom">
+        <address class="mobile-menu-contacts">
+          <ul class="mobile-menu-contact-list">
+            <li>
+              <a class="mobile-menu-phone" href="tel:+110001111111"
+                >+11 (000) 111-11-11</a
+              >
+            </li>
+            <li>
+              <a class="mobile-menu-email" href="mailto:info@devstudio.com"
+                >info@devstudio.com</a
+              >
+            </li>
+          </ul>
+        </address>
+        <ul class="mobile-menu-socials">
+          <li>
+            <a class="mobile-menu-social-link" href="#" aria-label="Instagram">
+              <svg width="24" height="24" fill="#f4f4fd">
+                <use href="./images/icons.svg#instagram"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="mobile-menu-social-link" href="#" aria-label="Twitter">
+              <svg width="24" height="24" fill="#f4f4fd">
+                <use href="./images/icons.svg#twitter"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="mobile-menu-social-link" href="#" aria-label="Facebook">
+              <svg width="24" height="24" fill="#f4f4fd">
+                <use href="./images/icons.svg#facebook"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="mobile-menu-social-link" href="#" aria-label="LinkedIn">
+              <svg width="24" height="24" fill="#f4f4fd">
+                <use href="./images/icons.svg#linkedin"></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Modal section -->
+    <div class="backdrop" id="modal" data-modal>
       <div class="modal">
-        <button class="modal-close" type="button">
+        <button class="modal-close" type="button" data-modal-close>
           <svg width="8" height="8" fill="#2E2F42">
             <use href="./images/icons.svg#icon-close"></use>
           </svg>
@@ -693,5 +819,7 @@
         </form>
       </div>
     </div>
+    <script src="./js/menu.js"></script>
+    <script src="./js/modal.js"></script>
   </body>
 </html>
